@@ -17,3 +17,10 @@ Mis lecciones de Python en baby steps: de cero a crear agentes de IA.
   - `nombre = Jivanz` sin comillas → NameError.
   - `moneda` vs `monedas` dos veces: el nombre de la variable tiene que ser exactamente igual en todos lados.
 - Resultado: vida 100 → 75 y monedas 3 → 2.
+
+## Lección 8 — Operaciones e input()
+
+- Qué hace: pide el daño con `input()`, lo convierte con `int()` y resta la vida (`entrada.py`).
+- Errores depurados (yo solo):
+  - Escribí la letra `l` en vez del dígito `1` → `ValueError: invalid literal for int()`. `int()` solo acepta dígitos, no palabras como "Diez".
+- Resultado: con daño 45, `Te queda 55 de vida`.
