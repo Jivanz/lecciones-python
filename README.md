@@ -43,3 +43,12 @@ Mis lecciones de Python en baby steps: de cero a crear agentes de IA.
   - Los `print` dentro de los `if` estaban sin sangría → `IndentationError: expected an indented block`. Después de los dos puntos, el bloque va 4 espacios más adentro.
   - La línea 14 (`print('!Jefe Final¡')`) seguía fallando aunque se veía bien: había un carácter invisible en las comillas. Se arregló borrando la línea y escribiéndola de nuevo a mano.
 - Resultado: `Oleada 1` a `Oleada 5`; `Vida 75`, `Vida 50`, `Vida 25`, `Vida 0` y `Game over`; `Oleada 1` a `Oleada 10` con `El Subjefe aparecio` en la 5 y `Jefe Final¡` en la 10.
+
+## Lección 11 — Listas en Python
+
+- Qué hace: guarda varias cosas juntas en una sola variable entre corchetes, accede por posición empezando en 0, agrega con `append` y recorre con `for` (`inventario.py`).
+- Mi mochila: en vez de la del ejemplo, hice la mía con `computadora`, `cargador` y `monitor`, y le agregué `mouse` con `append`.
+- Errores depurados (yo solo, leyendo el traceback):
+  - Tecleé `python inventari.py` sin la `o` → Python respondió que no existe el archivo (`[Errno 2] No such file or directory`). El nombre del archivo tiene que ser exacto.
+  - Probé la pregunta del reto, `print(inventario[10])` → `IndexError: list index out of range`. La lista solo tiene 5 elementos (posiciones 0-4), así que la posición 10 no existe y el programa se detiene en esa línea, sin borrar lo que ya imprimió.
+- Resultado: `espada`; `espada`, `pocion`, `escudo`, `mapa`; `espada`; `computadora`, `cargador`, `monitor`; y luego el `IndexError` en la línea 14.
