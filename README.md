@@ -33,3 +33,13 @@ Mis lecciones de Python en baby steps: de cero a crear agentes de IA.
   - Probé las dos ramas: daño 85 → "¡Usa pocion ya!" (vida 15) y daño 25 → "Sigues peleando. Vida: 75".
 - Nota para después: con dos `if` separados, vida 20 imprime "¡Cuidado!" y "Todo bien" a la vez. Con `elif` solo correría una rama.
 - Resultado: el programa decide solo según la vida que queda.
+
+## Lección 10 — Bucles en Python
+
+- Qué hace: repite cosas sin escribirlas mil veces: un `for` con `range` para las oleadas de enemigos y un `while` que baja la vida hasta 0 (`bucles.py`).
+- El reto: con un `for` de la oleada 1 a la 10, en la oleada 5 aparece "El Subjefe aparecio" y en la 10 "!Jefe Final¡".
+- Errores depurados (yo solo, leyendo el traceback):
+  - Usé `=` en vez de `==` en los `if` → `SyntaxError: invalid syntax`. En un `if` se pregunta con `==`; `=` solo guarda un valor.
+  - Los `print` dentro de los `if` estaban sin sangría → `IndentationError: expected an indented block`. Después de los dos puntos, el bloque va 4 espacios más adentro.
+  - La línea 14 (`print('!Jefe Final¡')`) seguía fallando aunque se veía bien: había un carácter invisible en las comillas. Se arregló borrando la línea y escribiéndola de nuevo a mano.
+- Resultado: `Oleada 1` a `Oleada 5`; `Vida 75`, `Vida 50`, `Vida 25`, `Vida 0` y `Game over`; `Oleada 1` a `Oleada 10` con `El Subjefe aparecio` en la 5 y `Jefe Final¡` en la 10.
