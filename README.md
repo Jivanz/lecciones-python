@@ -52,3 +52,12 @@ Mis lecciones de Python en baby steps: de cero a crear agentes de IA.
   - Tecleé `python inventari.py` sin la `o` → Python respondió que no existe el archivo (`[Errno 2] No such file or directory`). El nombre del archivo tiene que ser exacto.
   - Probé la pregunta del reto, `print(inventario[10])` → `IndexError: list index out of range`. La lista solo tiene 5 elementos (posiciones 0-4), así que la posición 10 no existe y el programa se detiene en esa línea, sin borrar lo que ya imprimió.
 - Resultado: `espada`; `espada`, `pocion`, `escudo`, `mapa`; `espada`; `computadora`, `cargador`, `monitor`; y luego el `IndexError` en la línea 14.
+
+## Lección 12 — Funciones en Python
+
+- Qué hace: define funciones con `def`, parámetros y `return` sobre el inventario: `saludar`, `contar_objetos`, `mostrar_inventario` y `agregar_objeto` (`funciones.py`).
+- Errores depurados el 14-dic-2026:
+  - Faltaba una coma en `print('Hola,' nombre)` → `SyntaxError: invalid syntax`. Debe ser `print('Hola,', nombre)`.
+  - En `mostrar_inventario` puse `return len(inventario)` y el `for` quedó fuera de la función: el `for` va dentro, indentado, imprimiendo cada objeto.
+  - Llamé `agregar_objeto.append(...)` sobre la función en vez de la lista → `AttributeError: 'function' object has no attribute 'append'`. El `append` va sobre el inventario, dentro de la función.
+- Resultado: saluda a Jivanz y a Sofia, cuenta 3 objetos, y el inventario crece con `brujula` y `mapa`, conservando la `Llave`.
